@@ -1,5 +1,11 @@
 # توقعات السكان — UN World Population Prospects 2024
 
+![لقطة من البرنامج / Screenshot](shots/01-overview-ar.png)
+
+**أسئلة يجيبها:** متى تبلغ مصر ذروتها؟ وأين تختلف التوقعات بين السيناريوهات؟
+**Questions it answers:** When does Egypt peak, and where do the scenarios diverge?
+
+
 **برنامج واحد، ملف HTML واحد، يعمل بدون إنترنت.** كل رقم فيه من إصدار الأمم المتحدة الرسمي للتوقعات السكانية 2024، السيناريو المتوسط، ومكتوب معه اسم مؤشره وسنته.
 
 **A single offline HTML file.** Every figure comes from the United Nations World Population Prospects 2024, medium variant, and carries its indicator name and year.
@@ -130,3 +136,19 @@ Required citation:
 | `LOG.md` | سجل البناء والقرارات والأخطاء اللي اتصلحت / build log, decisions and the errors that were found and fixed |
 | `CODE-GUIDE.md` | شرح كل جزء من الكود / a guide to every part of the code |
 | `shots/` | 12 شاشة حقيقية من البرنامج وهو شغال / 12 real screenshots of the running app |
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/UN-WPP-2024.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/UN-WPP-2024.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
